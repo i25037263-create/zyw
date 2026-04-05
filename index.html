@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liuzhou - Welcome</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="welcome-page">
+        <div class="welcome-overlay"></div>
+        <div class="welcome-particles" id="particles"></div>
+        <div class="welcome-card">
+            <img src="./images/logo.png" alt="Liuzhou Logo">
+            <h1>Liuzhou</h1>
+            <div class="welcome-subtitle">City of Dragons</div>
+            <p class="welcome-desc">Discover the enchanting city where majestic mountains meet the winding Liu River. A place of rich culture, exquisite cuisine, and timeless beauty waiting to be explored.</p>
+            <a href="./home.html" class="welcome-btn">Explore Now</a>
+            <div class="welcome-footer">i25037263@student.newinti.edu.my</div>
+        </div>
+    </div>
+    <script>
+        (function() {
+            var container = document.getElementById('particles');
+            for (var i = 0; i < 30; i++) {
+                var p = document.createElement('div');
+                p.className = 'particle';
+                p.style.left = Math.random() * 100 + '%';
+                p.style.width = p.style.height = (Math.random() * 4 + 2) + 'px';
+                p.style.animationDuration = (Math.random() * 10 + 8) + 's';
+                p.style.animationDelay = (Math.random() * 8) + 's';
+                container.appendChild(p);
+            }
+        })();
+    </script>
+</body>
+</html>
